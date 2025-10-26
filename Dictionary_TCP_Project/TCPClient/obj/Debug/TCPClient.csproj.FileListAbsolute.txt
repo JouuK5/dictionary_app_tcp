@@ -1,0 +1,7 @@
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPClient\bin\Debug\TCPClient.exe.config
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPClient\bin\Debug\TCPClient.exe
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPClient\bin\Debug\TCPClient.pdb
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPClient\obj\Debug\TCPClient.csproj.AssemblyReference.cache
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPClient\obj\Debug\TCPClient.csproj.CoreCompileInputs.cache
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPClient\obj\Debug\TCPClient.exe
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPClient\obj\Debug\TCPClient.pdb

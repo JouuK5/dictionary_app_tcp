@@ -1,0 +1,7 @@
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPServer\bin\Debug\TCPServer.exe.config
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPServer\bin\Debug\TCPServer.exe
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPServer\bin\Debug\TCPServer.pdb
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPServer\obj\Debug\TCPServer.csproj.AssemblyReference.cache
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPServer\obj\Debug\TCPServer.csproj.CoreCompileInputs.cache
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPServer\obj\Debug\TCPServer.exe
+C:\Users\chaut\source\repos\Dictionary_TCP_Project\TCPServer\obj\Debug\TCPServer.pdb

@@ -1,0 +1,5 @@
+admin=123
+rin=123
+user=123
+test=123
+yume=123
